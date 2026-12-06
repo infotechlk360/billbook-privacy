@@ -9,7 +9,7 @@
       "title": "Prime Player",
       "tagline": "Powerful video and music player with video downloading.",
       "package": "com.infotechlk.prime_player",
-      "icon": "https://raw.githubusercontent.com/YOU/REPO/main/icons/secondapp.png",
+      "icon": "app_logo.png",
       "badge": "NEW",
       "start": "2026-12-01",
       "end": "2027-03-01",
