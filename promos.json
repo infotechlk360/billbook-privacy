@@ -1,0 +1,27 @@
+{
+  "settings": {
+    "minDaysSinceInstall": 3,
+    "minDaysBetweenPopups": 4
+  },
+  "apps": [
+    {
+      "id": "my-second-app",
+      "title": "My Second App",
+      "tagline": "One short, honest line about what it does for the user.",
+      "package": "com.yourcompany.secondapp",
+      "icon": "https://raw.githubusercontent.com/YOU/REPO/main/icons/secondapp.png",
+      "badge": "NEW",
+      "start": "2026-12-01",
+      "end": "2027-03-01",
+      "maxShows": 3,
+      "popup": true
+    },
+    {
+      "id": "my-third-app",
+      "title": "My Third App",
+      "tagline": "Listed under About > More apps from us only (no popup).",
+      "package": "com.yourcompany.thirdapp",
+      "popup": false
+    }
+  ]
+}
