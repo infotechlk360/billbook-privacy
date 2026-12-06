@@ -5,10 +5,10 @@
   },
   "apps": [
     {
-      "id": "my-second-app",
-      "title": "My Second App",
-      "tagline": "One short, honest line about what it does for the user.",
-      "package": "com.yourcompany.secondapp",
+      "id": "com.infotechlk.prime_player",
+      "title": "Prime Player",
+      "tagline": "Powerful video and music player with video downloading.",
+      "package": "com.infotechlk.prime_player",
       "icon": "https://raw.githubusercontent.com/YOU/REPO/main/icons/secondapp.png",
       "badge": "NEW",
       "start": "2026-12-01",
