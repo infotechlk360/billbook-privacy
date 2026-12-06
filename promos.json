@@ -9,7 +9,7 @@
       "title": "Prime Player",
       "tagline": "Powerful video and music player with video downloading.",
       "package": "com.infotechlk.prime_player",
-      "icon": "app_logo.png",
+      "icon": "https://github.com/infotechlk360/billbook-privacy/blob/main/app_logo.png",
       "badge": "NEW",
       "start": "2026-12-01",
       "end": "2027-03-01",
@@ -22,6 +22,8 @@
       "tagline": "Listed under About > More apps from us only (no popup).",
       "package": "com.yourcompany.thirdapp",
       "popup": false
+      "start": "2027-12-01",
+      "end": "2028-03-01",
     }
   ]
 }
